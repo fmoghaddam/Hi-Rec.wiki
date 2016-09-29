@@ -1,4 +1,3 @@
-# FAQ
 ### 1. How to run the project without importing it to Eclipse?
 As this project is based on Gradle, it can be simply run. If you want to run it without changing any java code, then just do the following steps:
 * Download the repository
